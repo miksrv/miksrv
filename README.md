@@ -11,13 +11,13 @@ This account is where my side projects live: a robotic observatory, a CubeSat, a
 A remote robotic observatory that captures, processes, and publishes deep-sky images every clear night — no human in the loop. Four random picks from the archive, refreshed nightly by a build script:
 
 <p align="center">
-<img src="https://api.astro.miksoft.pro/astrophotos/M51/M51-15.05.2022_medium.jpg" alt="M51" width="23%" />
-<img src="https://api.astro.miksoft.pro/astrophotos/IC1396/IC1396-20.10.2020_medium.jpg" alt="IC1396" width="23%" />
-<img src="https://api.astro.miksoft.pro/astrophotos/M27/M27-18.02.2021_medium.jpeg" alt="M27" width="23%" />
-<img src="https://api.astro.miksoft.pro/astrophotos/IC1805/IC1805-04.04.2026_medium.jpg" alt="IC1805" width="23%" />
+<img src="https://api.astro.miksoft.pro/astrophotos/M27/M27-24.03.2021_medium.jpg" alt="M27" width="23%" />
+<img src="https://api.astro.miksoft.pro/astrophotos/NGC6995/NGC6995-05.08.2021_medium.jpg" alt="NGC6995" width="23%" />
+<img src="https://api.astro.miksoft.pro/astrophotos/NGC6823/NGC6823-23.11.2025_medium.jpeg" alt="NGC6823" width="23%" />
+<img src="https://api.astro.miksoft.pro/astrophotos/M81/M81-31.05.2021_medium.jpg" alt="M81" width="23%" />
 </p>
 
-_Last updated: Sunday, December 27, 2026_
+_Last updated: Tuesday, December 29, 2026_
 
 ---
 
